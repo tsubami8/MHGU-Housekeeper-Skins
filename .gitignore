@@ -1,0 +1,5 @@
+/target/
+*.nro
+*.so
+*.zip
+.DS_Store

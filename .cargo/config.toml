@@ -1,0 +1,13 @@
+[build]
+target = "armv7a-none-eabi.json"
+
+[target.armv7a-none-eabi]
+rustflags = [
+    "-C", "link-arg=-z",
+    "-C", "link-arg=text",
+]
+
+[unstable]
+build-std = ["core", "alloc"]
+build-std-features = ["compiler-builtins-mem"]
+json-target-spec = true
