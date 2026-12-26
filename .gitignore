@@ -1,5 +1,9 @@
-/target/
-*.nro
-*.so
+/dist/
+/lab_*/
+*.dll
+*.lib
+*.pdb
+*.exp
 *.zip
+__pycache__/
 .DS_Store
